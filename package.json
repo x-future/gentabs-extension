@@ -1,0 +1,23 @@
+{
+  "name": "gentabs-extension",
+  "version": "1.0.0",
+  "description": "GenTabs Browser Extension - AI-powered tab management",
+  "scripts": {
+    "build": "./build.sh",
+    "dev": "echo 'Load the extension in Chrome from chrome://extensions/'",
+    "test": "echo 'Test the extension by loading it in Chrome'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/ai-gentabs"
+  },
+  "keywords": [
+    "chrome-extension",
+    "browser-extension",
+    "tab-management",
+    "gentabs",
+    "ai"
+  ],
+  "author": "GenTabs AI",
+  "license": "MIT"
+}

@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "GenTabs AI",
+  "version": "1.0.0",
+  "description": "AI-powered browser tab management - Import, organize, and analyze your tabs with GenTabs",
+  "permissions": [
+    "tabs",
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://localhost:*/*",
+    "http://127.0.0.1:*/*",
+    "https://gentabs.pro/*",
+    "https://www.gentabs.pro/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://localhost:*/*", "http://127.0.0.1:*/*", "https://gentabs.pro/*", "https://www.gentabs.pro/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Open GenTabs"
+  },
+  "externally_connectable": {
+    "matches": ["http://localhost:*/*", "http://127.0.0.1:*/*", "https://gentabs.pro/*", "https://www.gentabs.pro/*"]
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
